@@ -10,4 +10,6 @@
 
 [Soft Robotics Training Github](https://github.com/SoftBankRoboticsTraining)
 
+[StudioTools- github repo full of useful stuff] (https://github.com/pepperhacking)
+
 Choregraphe - licence Key - 654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45
